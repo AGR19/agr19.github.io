@@ -14,7 +14,17 @@ My current research spans multiple domains at the intersection of AI, knowledge 
 
 ### Thesis (with Dr. Srividya Bansal)
 
-- **Domain Agnostic Ontology Alignment Techniques Using AI**
+- **Towards Domain-Agnostic Ontology Alignment Using AI: A Comparative Study of Post-Training and Harness Engineering Methods** *(Status : Defended on November 6, 2026)*
+  - Committee: Srividya Bansal (Chair), Raghu Santanam, Collin Sellman, Pranut Jain
+
+<div style="display: flex; flex-wrap: wrap; gap: 15px; margin: 15px 0 25px;">
+  <div style="flex: 1; min-width: 280px;">
+    <img src="/images/thesis-defense-2026.jpg" alt="MS thesis defense, November 6, 2026" style="width: 100%; border-radius: 8px;">
+  </div>
+  <div style="flex: 1; min-width: 280px;">
+    <img src="/images/thesis-defense-2026-committee.jpg" alt="With the thesis committee after the MS thesis defense" style="width: 100%; border-radius: 8px;">
+  </div>
+</div>
 
 ### Knowledge Graphs & Ontology Alignment (with Dr. Srividya Bansal)
 
@@ -25,7 +35,7 @@ My current research spans multiple domains at the intersection of AI, knowledge 
 
 *Supported by the Charles Koch Foundation*
 
-- **Individuals in the Dataset: Multi-Modal AI Approaches to Understand Learner Heterogeneity** - Multi-modal AI approaches to analyze learner differences and personalize educational pathways *(Status : Accepted at INFORMS)*
+- **Individuals in the Dataset: Multi-Modal AI Approaches to Understand Learner Heterogeneity** - Multi-modal AI approaches to analyze learner differences and personalize educational pathways *(Status : Presented at INFORMS Annual Meeting, November 2, 2026)*
 
 ### Africa Skills Observatory (with Dr. Raghu Santanam & Dr. Ashish Satpathy)
 

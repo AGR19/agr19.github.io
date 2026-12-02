@@ -5,6 +5,7 @@ type: "Conference Presentation"
 permalink: /talks/2026-informs-annual-meeting
 venue: "INFORMS Annual Meeting 2026"
 date: 2026-11-02
+location: "Moscone Center, San Francisco, CA"
 ---
 
 Presented "Individuals in the Dataset: Multi-Modal and AI Approaches to Understand Learner Heterogeneity" at the INFORMS Annual Meeting 2026. The talk shared methods from the Koch–AWS Cloud Foundations Program, using multi-modal and AI approaches to analyze learner differences and personalize educational pathways. This work is supported by the Charles Koch Foundation.

@@ -17,15 +17,6 @@ My current research spans multiple domains at the intersection of AI, knowledge 
 - **Towards Domain-Agnostic Ontology Alignment Using AI: A Comparative Study of Post-Training and Harness Engineering Methods** *(Status : Defended on November 6, 2026)*
   - Committee: Srividya Bansal (Chair), Raghu Santanam, Collin Sellman, Pranut Jain
 
-<div style="display: flex; flex-wrap: wrap; gap: 15px; margin: 15px 0 25px;">
-  <div style="flex: 1; min-width: 280px;">
-    <img src="/images/thesis-defense-2026.jpg" alt="MS thesis defense, November 6, 2026" style="width: 100%; border-radius: 8px;">
-  </div>
-  <div style="flex: 1; min-width: 280px;">
-    <img src="/images/thesis-defense-2026-committee.jpg" alt="With the thesis committee after the MS thesis defense" style="width: 100%; border-radius: 8px;">
-  </div>
-</div>
-
 ### Knowledge Graphs & Ontology Alignment (with Dr. Srividya Bansal)
 
 - **Knowledge Graph Interoperability and Reasoning: A survey of alignment, and RAG** - Comprehensive survey exploring entity alignment techniques and RAG frameworks for merging heterogeneous graphs *(Status : Accepted at IEEE ICSC 2026)*
